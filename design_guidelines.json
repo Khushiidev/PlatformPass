@@ -1,0 +1,94 @@
+{
+  "project_name": "PlatformPass",
+  "theme": "Light",
+  "archetype": "Archetype 4 (Swiss & High-Contrast / E-Governance variant)",
+  "design_philosophy": "Modern government-style interface. Clean, Minimal, Professional, Responsive, Accessible. 'Bootstrap 5 feel' implemented with Tailwind. High-trust civic utility focusing on task completion (booking & verifying tickets) rather than flashy marketing.",
+  "colors": {
+    "background_app": "#F8FAFC",
+    "background_surface": "#FFFFFF",
+    "primary_brand": "#1E3A8A",
+    "primary_action": "#2563EB",
+    "action_hover": "#1D4ED8",
+    "success": "#16A34A",
+    "warning": "#F59E0B",
+    "danger": "#DC2626",
+    "text_primary": "#0F172A",
+    "text_secondary": "#475569",
+    "border_color": "#E2E8F0",
+    "focus_ring": "#93C5FD"
+  },
+  "typography": {
+    "primary_font": "'IBM Plex Sans', sans-serif",
+    "css_import": "@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');",
+    "h1": "text-3xl md:text-4xl font-bold tracking-tight text-slate-900",
+    "h2": "text-2xl md:text-3xl font-semibold tracking-tight text-slate-900",
+    "h3": "text-xl font-semibold text-slate-800",
+    "body": "text-base font-normal text-slate-700 leading-relaxed",
+    "label": "text-sm font-medium text-slate-700 uppercase tracking-wide",
+    "small": "text-xs text-slate-500"
+  },
+  "layout": {
+    "container_max_width": "max-w-7xl mx-auto",
+    "page_padding": "px-4 sm:px-6 lg:px-8 py-8",
+    "dashboard_grid": "grid grid-cols-1 lg:grid-cols-12 gap-6",
+    "card_padding": "p-6",
+    "alignment": "Left-aligned content for readability, centered components only for QR code display and empty states."
+  },
+  "components": {
+    "card": "bg-white border border-slate-200 rounded-lg shadow-sm overflow-hidden",
+    "button_primary": "inline-flex items-center justify-center px-4 py-2 bg-blue-600 text-white text-sm font-medium rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors",
+    "button_secondary": "inline-flex items-center justify-center px-4 py-2 bg-white border border-slate-300 text-slate-700 text-sm font-medium rounded-md hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition-colors",
+    "input_field": "block w-full rounded-md border-slate-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 sm:text-sm px-3 py-2 border",
+    "header_nav": "bg-blue-900 text-white sticky top-0 z-50 shadow-md",
+    "sidebar_nav": "bg-white border-r border-slate-200 min-h-screen"
+  },
+  "visual_enhancers": {
+    "shadows": "Use very subtle shadows (shadow-sm) to separate cards from the Slate-50 background. Avoid heavy drop shadows.",
+    "borders": "1px solid borders (#E2E8F0) on cards, tables, and inputs to emulate structural Bootstrap 5 UI.",
+    "radius": "Medium border radius (rounded-md to rounded-lg). Avoid pill-shaped buttons to maintain professional govt feel.",
+    "icons": "Use 'lucide-react' for clean, consistent line icons."
+  },
+  "motion_and_interactions": {
+    "hover_states": "Subtle color darkening on buttons (e.g., bg-blue-600 to bg-blue-700).",
+    "focus_states": "All interactive elements must have a visible focus ring (focus:ring-2 focus:ring-blue-500) for accessibility.",
+    "page_transitions": "None. Keep it snappy and instantaneous like a utility portal."
+  },
+  "accessibility": {
+    "contrast": "Ensure minimum 4.5:1 ratio for text. Blue-600 on White and Blue-900 on White both pass.",
+    "aria_labels": "Required on all icon-only buttons and form inputs without visible labels.",
+    "keyboard_nav": "Ensure logical tab order through forms and dashboard."
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case based on their role.",
+    "examples": [
+      "data-testid='login-submit-button'",
+      "data-testid='ticket-pnr-input'",
+      "data-testid='dashboard-active-ticket'"
+    ]
+  },
+  "media": {
+    "images": {
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1582217900003-2b19c0e3a7d0",
+        "description": "Modern Indian railway train on track during daytime, to be used for the landing page hero section background."
+      },
+      "qr_scan_reference": {
+        "url": "https://images.unsplash.com/photo-1595079676339-1534801ad6cf",
+        "description": "Black smartphone displaying a QR code, can be used as a placeholder illustration for the Gate Scanner page."
+      },
+      "user_avatar_placeholder": {
+        "url": "https://images.pexels.com/photos/20157010/pexels-photo-20157010.jpeg",
+        "description": "Elegant portrait of a young male professional in a suit to use as a placeholder for the user profile avatar."
+      }
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install and configure IBM Plex Sans as the primary font family in Tailwind. We are using .js files not .tsx files.",
+    "Use Shadcn UI components extensively (Cards, Forms, Buttons, Dialogs, Tables) but override their default styles to map to the layout variables.",
+    "Do NOT use heavy glassmorphism, huge typography, or dark mode gradients. The portal should feel like a reliable, high-utility government website (e.g., UMANG, DigiLocker).",
+    "Ensure the QR ticket page is highly legible with a large white container for the QR code.",
+    "Use the provided media URLs exclusively. Do not use generic placeholders like via.placeholder.com.",
+    "Implement the 'data-testid' strategy universally for testing readiness.",
+    "Design the Admin/Analytics dashboard with strict grid systems (e.g., 3-column stats cards followed by a 2-column chart layout)."
+  ]
+}
